@@ -2,6 +2,11 @@
 
 An AI-powered resume screening platform that helps HR professionals shortlist and evaluate candidates efficiently by comparing multiple resumes against a given job description.
 
+```diff
+- This text will appear in red
++ This text will appear in green
+```
+
 (I will deploy it soon)
 
 ## 🚀 Overview
