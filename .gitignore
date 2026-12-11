@@ -1,0 +1,51 @@
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE and editor files
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Database files
+*.db
+*.sqlite3
+
+# Resume files - candidate personal information
+resumes/*
+!resumes/.gitkeep
+
+# Uploaded files
+uploads/
+storage/
+
+# Node.js dependencies
+node_modules/
+
+# Frontend build files
+dist/
+build/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
