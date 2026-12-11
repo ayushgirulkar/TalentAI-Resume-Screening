@@ -2,6 +2,8 @@
 
 An AI-powered resume screening platform that helps HR professionals shortlist and evaluate candidates efficiently by comparing multiple resumes against a given job description.
 
+(I will deploy it soon)
+
 ## 🚀 Overview
 
 TalentAI is a web-based resume screening system designed for HR professionals and recruiters.
